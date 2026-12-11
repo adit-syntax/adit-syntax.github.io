@@ -88,14 +88,6 @@ const projects = [
     "stack": "Java · Spring Boot · MySQL"
   },
   {
-    "name": "Health Risk API",
-    "category": "AI",
-    "description": "Machine learning API and dashboard for exploring modeled diabetes risk from CDC BRFSS survey data.",
-    "stack": "Python · Machine learning · Streamlit",
-    "demo": "https://health-risk-api.streamlit.app",
-    "status": null
-  },
-  {
     "name": "Agentic RAG",
     "category": "AI",
     "description": "Streamlit chat prototype that combines a LangChain agent, Hugging Face inference, and web search.",
@@ -114,12 +106,6 @@ const projects = [
     "description": "Multi-agent workspace coordinating specialized agents with retrieval and vector search.",
     "stack": "LangGraph · React · Node.js · Docker",
     "repo": "https://github.com/adit-syntax/VyuhaAI"
-  },
-  {
-    "name": "X Profile Recruiter Analyzer",
-    "category": "AI",
-    "description": "Flask hackathon prototype that uses Grok to compare X profile information with a job description.",
-    "stack": "Flask · X API · Grok"
   },
   {
     "name": "Screen Time Tracker",

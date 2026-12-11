@@ -47,10 +47,6 @@ const projectPreviews = {
     "src": "assets/project-art/peer-to-peer-wallet.webp",
     "concept": true
   },
-  "Health Risk API": {
-    "src": "assets/project-art/health-risk-api.webp",
-    "concept": true
-  },
   "Agentic RAG": {
     "src": "assets/project-art/agentic-rag.webp",
     "concept": true
@@ -61,10 +57,6 @@ const projectPreviews = {
   },
   "VyuhaAI": {
     "src": "assets/project-art/vyuhaai.webp",
-    "concept": true
-  },
-  "X Profile Recruiter Analyzer": {
-    "src": "assets/project-art/x-profile-recruiter-analyzer.webp",
     "concept": true
   },
   "Screen Time Tracker": {
