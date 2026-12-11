@@ -171,8 +171,7 @@ portrait.onclick=e=>{if(e.detail===0)jigglePortrait()};
 async function displayVisitorCount() {
   if (!/^https?:$/.test(location.protocol)) return;
   try {
-    const customDomain = /^(?:www\.)?aditsyntax\.(?:me|tech)$/.test(location.hostname);
-    const endpoint = customDomain ? "https://aditsyntax.me/api/visitors" : "/api/visitors";
+    const endpoint = "/api/visitors";
     const visitId = crypto.randomUUID();
     const options = {method:"POST", body:visitId, cache:"no-store", keepalive:true};
     let response;
