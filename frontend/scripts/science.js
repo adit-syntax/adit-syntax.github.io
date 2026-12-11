@@ -1,11 +1,10 @@
 "use strict";
 (() => {
   const theme = document.getElementById("theme");
-  const preferred = matchMedia("(prefers-color-scheme: light)");
   let choice;
   try { choice = localStorage.getItem("portfolio-theme"); } catch {}
   function applyTheme() {
-    const light = choice ? choice === "light" : preferred.matches;
+    const light = choice === "light";
     document.documentElement.dataset.theme = light ? "light" : "dark";
     theme.title = light ? "Switch to dark mode" : "Switch to light mode";
     theme.setAttribute("aria-label", theme.title);
@@ -26,7 +25,6 @@
     root.style.setProperty("--theme-radius", Math.ceil(radius) + "px");
     document.startViewTransition(applyTheme);
   };
-  preferred.addEventListener("change", applyTheme);
   applyTheme();
 
   const toolkit = [["C++", "assets/tool-logos/cplusplus.svg"], ["JavaScript", "assets/tool-logos/javascript.svg"], ["TypeScript", "assets/tool-logos/typescript.svg"], ["React", "assets/tool-logos/react.svg"], ["Next.js", "assets/tool-logos/nextjs.svg"], ["Node.js", "assets/tool-logos/nodejs.svg"], ["Express", "assets/tool-logos/express.svg"], ["FastAPI", "assets/tool-logos/fastapi.svg"], ["Django", "assets/tool-logos/django.svg"], ["Tailwind CSS", "assets/tool-logos/tailwindcss.svg"], ["LangChain", "assets/tool-logos/langchain.png"], ["LangGraph", "assets/tool-logos/langgraph.png"], ["Gemini", "assets/tool-logos/gemini.svg"], ["PostgreSQL", "assets/tool-logos/postgresql.svg"], ["MongoDB", "assets/tool-logos/mongodb.svg"], ["Firebase", "assets/tool-logos/firebase.svg"], ["Git", "assets/tool-logos/git.svg"], ["GitHub", "assets/tool-logos/github.svg"], ["Docker", "assets/tool-logos/docker.svg"], ["Linux", "assets/tool-logos/linux.svg"], ["Postman", "assets/tool-logos/postman.svg"], ["Vite", "assets/tool-logos/vitejs.svg"], ["Java", "assets/tool-logos/java.svg"], ["MySQL", "assets/tool-logos/mysql.svg"], ["Apache Kafka", "assets/tool-logos/apachekafka.svg"], ["Redis", "assets/tool-logos/redis.svg"], ["Elasticsearch", "assets/tool-logos/elasticsearch.svg"], ["Socket.IO", "assets/tool-logos/socketio.svg"], ["Flask", "assets/tool-logos/flask.svg"], ["Ollama", "assets/tool-logos/ollama.svg"], ["Streamlit", "assets/tool-logos/streamlit.svg"], ["n8n", "assets/tool-logos/n8n.png"], ["Chroma", "assets/tool-logos/chroma.png"], ["Python", "assets/tool-logos/python.svg"]];
