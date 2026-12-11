@@ -94,7 +94,6 @@ function projectButton(project, featured = false) {
   return button;
 }
 ["Vaani","Heuristiq","Vasati","VaultEdge"].map(name => projects.find(project => project.name === name)).forEach((project) => byId("featured").append(projectButton(project, true)));
-projects.filter(({ category }) => category === "Algorithms").forEach((project) => byId("experiment-items").append(projectButton(project)));
 const category = byId("category");
 const roleSections = {
   "Full stack": "Full-stack developer",
