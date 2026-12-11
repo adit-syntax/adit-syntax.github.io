@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Aditya Singh builds full-stack applications, AI tools, and distributed systems. Explore his work, projects, and credentials.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/icons/favicon.ico" sizes="16x16 32x32 48x48 64x64"><link rel="apple-touch-icon" href="assets/icons/touch-icon.png">
+<title>Aditya Singh | Software Developer</title>
+<link rel="stylesheet" href="styles/style.css">
+<script src="data/data.js" defer></script>
+<script src="data/project-previews.js" defer></script>
+<script src="scripts/site.js" defer></script>
+<link rel="stylesheet" href="styles/motion.css"><script defer src="scripts/motion.js"></script><link rel="stylesheet" href="styles/science.css"><script src="data/activity.js" defer></script><script src="scripts/science.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="menu">
+  <button id="menu-toggle" aria-controls="menu-links" aria-expanded="false"><span class="mascot" aria-hidden="true"></span><span id="menu-label">MENU</span></button>
+  <nav id="menu-links" aria-label="Main" hidden><a href="#main">Home</a><a href="#work">Work</a><a href="#articles">Articles</a><a href="#projects">Projects</a><a href="#experiments">Experiments</a><a href="#credentials">Credentials</a><a href="#achievements">Achievements</a><a href="#activity">Activity</a><a href="#tools">Stack &amp; tools</a><a href="#contact">Contact</a></nav>
+</header>
+<button class="veil" aria-label="Dismiss navigation" tabindex="-1" hidden></button><main id="main">
+  <button id="theme" type="button" aria-label="Switch color theme">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+      <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+      <path class="moon" d="M20.4 14A8.6 8.6 0 0 1 10 3.6 8.6 8.6 0 1 0 20.4 14Z"/>
+    </svg>
+  </button>
+  <section class="intro" aria-labelledby="name">
+    <button class="portrait" aria-label="Animate Aditya Singh&#39;s profile picture"><img src="assets/images/portrait.webp" alt="Illustrated portrait of Aditya Singh at his desk" draggable="false"></button>
+    <h1 id="name"><span>Hi, I'm</span> Aditya Singh</h1>
+    <p class="role">Software Developer</p>
+    <p class="bio">I build full-stack applications, AI tools, and distributed systems. I'm studying Computer Science &amp; Engineering (Data Science) at AKGEC and currently building <button class="inline" data-project="RailFlow">RailFlow</button>. Explore <button class="inline" data-project="ResolvAI">ResolvAI</button> and <button class="inline" data-project="InterQ">InterQ</button>.</p>
+    <details class="clock"><summary id="india-time">Time in India</summary><span id="local-time"></span></details>
+  </section>
+
+  <section id="work">
+    <h2>Work</h2>
+    <div class="timeline">
+      <details><summary><strong>Indusfly Technologies</strong><span>SDE Intern · Mar–Sep 2026</span></summary><p>Built React, Node.js, and PostgreSQL modules for e-governance workflows, including onboarding, document approvals, and service status updates.</p></details>
+      <details><summary><strong>Infosys Springboard</strong><span>AI Developer Intern · Dec 2025–Feb 2026</span></summary><p>Developed Vaani, a voice-enabled email and messaging assistant with biometric sign-in and natural language command handling.</p></details>
+      <details><summary><strong>Computer Society of India</strong><span>Coordinator · Since Oct 2024</span></summary><p>Coordinated technical events including CINE-24 and CodeShell-24, and contributed to collaborative student projects.</p></details>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="section-head"><h2>Articles</h2><button class="quiet" id="article-all" aria-expanded="false">See all</button></div>
+    <div id="article-track" class="carousel" aria-label="Engineering notes" tabindex="0"></div>
+    <div class="pager"><div id="article-dots"></div><div class="pager-buttons"><button id="article-prev" aria-label="Previous article"><i></i></button><button id="article-next" aria-label="Next article"><i></i></button></div></div>
+  </section>
+  <section id="projects">
+    <div class="section-head"><h2>Projects</h2><a target="_blank" rel="noopener noreferrer" class="quiet" href="https://github.com/adit-syntax?tab=repositories">GitHub</a></div>
+    <div id="featured" class="project-grid"></div>
+    <button class="browse-button" data-library="projects-library"><span class="browse-label">Browse all projects</span><span class="browse-arrow" aria-hidden="true">&#8250;</span></button>
+  </section>
+
+  <section id="experiments">
+    <h2>Experiments</h2>
+    <div class="list" id="experiment-items"></div>
+  </section>
+
+  <section id="credentials">
+    <div class="section-head"><h2>Credentials</h2><span class="quiet" id="credential-count"></span></div>
+    <div id="featured-credentials" class="project-grid"></div>
+    <button class="browse-button" data-library="credentials-library"><span class="browse-label">Browse all credentials</span><span class="browse-arrow" aria-hidden="true">&#8250;</span></button>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <div class="list records">
+      <p><strong>GATE 2026 · Computer Science</strong><span>AIR 7514 · score 500</span></p>
+      <a target="_blank" rel="noopener noreferrer" href="https://leetcode.com/u/aditsyntax/"><strong>LeetCode</strong><span>Knight · peak 1938</span></a>
+      <a target="_blank" rel="noopener noreferrer" href="https://codeforces.com/profile/aditsyntax"><strong>Codeforces</strong><span>Pupil · peak 1353</span></a>
+      <a target="_blank" rel="noopener noreferrer" href="https://www.codechef.com/users/aditsyntax"><strong>CodeChef</strong><span>2 Star · peak 1568</span></a>
+      <p><strong>Tata Imagination Challenge 2025</strong><span>National semifinalist</span></p>
+    </div>
+  </section>
+  <section id="activity">
+    <div class="section-head"><h2>Activity</h2><span class="quiet" id="feed-date">Saved activity through Dec 10, 2026</span></div>
+    <div class="activity-panel">
+        <div class="activity-head">
+          <div><strong id="calendar-total"></strong><span id="active-days"></span></div>
+          <div class="sources" role="group" aria-label="Activity sources">
+            <label><input type="checkbox" id="gh-source" checked><span>GitHub</span></label>
+            <label><input type="checkbox" id="cp-source" checked><span>Competitive programming</span></label>
+          </div>
+        </div>
+        <label class="period-picker">Period <select id="period"><option value="">Full year</option></select></label>
+        <div class="calendar-scroll"><div class="calendar-sheet">
+          <div id="months" aria-hidden="true"></div>
+          <div class="month-weekdays" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div><div class="calendar-body"><div class="weekdays" aria-hidden="true"><span>Mon</span><span>Wed</span><span>Fri</span></div><div id="calendar" aria-label="Daily activity"></div></div>
+        </div></div>
+        <div class="activity-foot"><p id="day-info" aria-live="polite"></p><div class="intensity" aria-label="Activity intensity, from low to high">Less <i></i><i></i><i></i><i></i><i></i> More</div></div>
+      </div>
+  </section>
+  <section id="tools"><div class="section-head"><h2>Stack &amp; tools</h2></div>
+    <div class="orbit-shell"><button id="orbit-prev" aria-label="Previous tool">&#8249;</button><div id="orbit" tabindex="0" aria-label="Tool panorama. Use left and right arrow keys."></div><button id="orbit-next" aria-label="Next tool">&#8250;</button></div>
+    <button class="browse-button" id="explore-toolkit" aria-haspopup="dialog" aria-controls="detail"><span class="browse-label">Explore the toolkit</span><span class="browse-arrow" aria-hidden="true">&#8250;</span></button>
+  </section>
+
+  <footer id="contact">
+    <figure id="thought"><blockquote>&ldquo;What I cannot create,<br>I do not understand.&rdquo;</blockquote><figcaption>Richard Feynman</figcaption></figure><p id="visits" hidden></p><h2>Let&rsquo;s build something<br>extraordinary</h2>
+    <nav aria-label="Get in touch"><a href="mailto:aditsyntax@gmail.com" aria-label="Email" title="Email"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg></a><a target="_blank" rel="noopener noreferrer" href="https://linkedin.com/in/aditsyntax" aria-label="LinkedIn" title="LinkedIn"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 10v9 M5 6v.1 M10 19v-9 M10 14c0-5 8-6 8 0v5"/></svg></a><a target="_blank" rel="noopener noreferrer" href="https://github.com/adit-syntax" aria-label="GitHub" title="GitHub"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 21v-3c-4 1-4-2-6-3m14 6v-4c0-1-.3-1.5-.8-2 3-.3 5.8-1.5 5.8-6 0-1.4-.4-2.5-1.4-3.5.2-.9.1-2.2-.3-3.1-1.4 0-2.7.7-3.6 1.3a13 13 0 0 0-7.4 0C7.1 3 5.8 2.4 4.6 2.4c-.5 1.2-.5 2.2-.2 3.2C3.5 6.6 3 7.7 3 9c0 4.5 2.8 5.6 5.8 6-.7.7-.8 1.3-.8 2"/></svg></a></nav>
+    <div class="footer-base"><span>&copy; 2026 Aditya Singh</span><div><a target="_blank" rel="noopener noreferrer" href="assets/resume.pdf">R&eacute;sum&eacute;</a><span>or</span><a href="mailto:aditsyntax@gmail.com">Mail me</a></div></div></footer>
+</main><button id="page-up" aria-label="Back to top" hidden><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="m4 11 5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+<dialog class="library" id="projects-library" aria-labelledby="projects-title"><div class="library-head"><h2 id="projects-title">All projects</h2><form method="dialog"><button aria-label="Close all projects">Close</button></form></div><div class="library-body"><label class="filter">Role <select id="category"><option>All roles</option></select></label><div id="archive-items"></div></div></dialog>
+<dialog class="library" id="credentials-library" aria-labelledby="credentials-title"><div class="library-head"><h2 id="credentials-title">All credentials</h2><form method="dialog"><button aria-label="Close all credentials">Close</button></form></div><div class="library-body"><div id="credential-list"></div></div></dialog>
+<dialog id="detail" aria-labelledby="detail-title">
+  <button id="close" aria-label="Close details">Close</button>
+  <div id="detail-body"></div>
+</dialog>
+</body>
+</html>

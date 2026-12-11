@@ -1,0 +1,11 @@
+{
+  "name": "aditya-singh-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server/dev.mjs",
+    "cf:dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  }
+}
