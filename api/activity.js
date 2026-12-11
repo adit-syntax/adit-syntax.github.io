@@ -5,7 +5,9 @@ const portfolioOrigins = new Set([
   "https://aditsyntax.me",
   "https://www.aditsyntax.me",
   "https://aditsyntax.tech",
-  "https://www.aditsyntax.tech"
+  "https://www.aditsyntax.tech",
+  "https://aditsyntax.dev",
+  "https://www.aditsyntax.dev"
 ]);
 
 async function readUpstream(url, format = "json") {
