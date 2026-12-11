@@ -64,11 +64,12 @@ export default async function handler(req, res) {
 
   try {
     if (redisUrl && redisToken) {
-      const [, cardRes, ghRes] = await redisPipeline(redisUrl, redisToken, [
+      const [addRes, cardRes, ghRes] = await redisPipeline(redisUrl, redisToken, [
         ["SADD", "portfolio:visitors", visitId],
         ["SCARD", "portfolio:visitors"],
         ["GET", "portfolio:github_views"]
       ]);
+      const isNewVisit = addRes?.result === 1;
       const websiteTotal = Number(cardRes?.result || 0);
       let saved = null;
       if (ghRes?.result) {
@@ -76,7 +77,7 @@ export default async function handler(req, res) {
       }
 
       let githubTotal = saved?.total;
-      if (!saved || Date.now() - saved.checked >= 60000) {
+      if (!saved || isNewVisit) {
         try {
           const fresh = await fetchKomarevViews();
           githubTotal = Math.max(saved?.total || 0, fresh);
